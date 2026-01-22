@@ -1,0 +1,80 @@
+ .queen {
+     height: 50px;
+     width: 60%;
+     background-color: darkgrey;
+     margin: auto;
+     margin-top: 10px;
+     padding-top: 30px;
+     padding-left: 10px;
+ }
+
+ .home {
+     background-color: darkgray;
+     height: 20px;
+     width: 60px;
+ }
+
+ .aboutus {
+     background-color: darkgray;
+     height: 20px;
+     width: 80px;
+ }
+
+ .contact {
+     background-color: darkgray;
+     height: 20px;
+     width: 80px;
+ }
+
+ .king {
+     height: 400px;
+     width: 60%;
+     background-color: darkgrey;
+     margin: auto;
+     margin-top: 10px;
+ }
+
+ .father {
+     height: 400px;
+     width: 48%;
+     background-color: aliceblue;
+     float: left;
+     padding-left: 10px;
+ }
+ .mother{
+    height: 400px;
+    width: 50%;
+    background-color: aqua;
+    float: right;
+ }
+ .first{
+    height: 200px;
+    width: 100%;
+    background-color: rgb(67, 34, 202);
+ }
+ .picture{
+    height: 200px;
+    width: 100%;
+    padding-left: 5px;
+ }
+ .second{
+    height: 200px;
+    width: 100%;
+    background-color: blueviolet;
+ }
+
+ .princess {
+     height: 200px;
+     width: 60%;
+     background-color: darkgrey;
+     margin: auto;
+     margin-top: 10px;
+ }
+
+ .prince {
+     height: 50px;
+     width: 60%;
+     background-color: darkgrey;
+     margin: auto;
+     margin-top: 10px;
+ }

@@ -1,0 +1,70 @@
+ .junior{ 
+    height: 50px;
+    width: 60%;
+    background-color: darkgrey;
+    padding-top: 10px;
+    margin: auto;
+    padding-left: 10px;
+    padding-top: 30px;
+    margin-top: 10px;
+ }
+ .baby{
+    height: 70%;
+    width: 60px;
+ }
+ .middle{
+    height: 70%;
+    width: 60px;
+ }
+ .top{
+    height: 70%;
+    width: 60px;
+ }
+ .primary{
+    height: 400px;
+    width: 60%;
+    background-color: darkgray;
+    margin: auto;
+    margin-top: 10px;
+ }
+ .one{
+    height: 400px;
+    width: 50%;
+    background-color: aqua;
+    float: left;
+    padding-left: 10px;
+ }
+ .two{
+    height: 400px;
+    width: 48%;
+    background-color: bisque;
+    float: right;
+ }
+ .picture{
+    height: 400px;
+    width: 100%;
+  }
+ .secondary{
+    height: 300px;
+    width: 60%;
+    background-color: darkgrey;
+    margin: auto;
+    margin-top: 10px;
+    padding-left: 10px;
+ }
+ .technical{
+    height: 300px;
+    width: 60%;
+    background-color: darkgrey;
+    margin: auto;
+    margin-top: 10px;
+    padding-left: 10px;
+ }
+ .universty{
+    height: 50px;
+    width: 60%;
+    background-color: darkgrey;
+    margin: auto;
+    margin-top: 10px;
+    padding-left: 10px;
+ }
